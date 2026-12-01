@@ -32,10 +32,10 @@
   "services": [
     {
       "slug": "websites-ecommerce",
-      "title": "Websites & E-commerce",
+      "title": "Websites and online stores",
       "title_bn": null,
       "icon": "🌐",
-      "summary": "Fast, conversion-focused websites and online stores built with Laravel.",
+      "summary": "Company websites and online stores built in Laravel, with an admin panel you can update yourself.",
       "description": "Your website is often the first place a customer checks before they buy or get in touch. We design and build fast, accessible websites that look great on every screen, explain your offer clearly and turn visitors into leads.\n\nWhen you are ready to sell online, we build full e-commerce stores with a product catalogue, cart, Stripe or PayPal payments, order tracking, coupons and stock management. You get an admin panel to update everything yourself.",
       "features": [
         "Custom UI/UX design for every page",
@@ -61,10 +61,10 @@
     },
     {
       "slug": "mobile-apps",
-      "title": "Mobile Apps",
+      "title": "Mobile apps",
       "title_bn": null,
       "icon": "📱",
-      "summary": "iOS and Android apps built with Flutter for customers, staff or internal tools.",
+      "summary": "Android and iOS apps built in Flutter, for your customers or your own staff.",
       "description": "A mobile app puts your product in your customer's pocket, or gives your team a simple tool they can use anywhere. We build with Flutter, so one codebase runs on both iOS and Android.",
       "features": [
         "iOS and Android from one codebase",
@@ -90,10 +90,10 @@
     },
     {
       "slug": "management-systems",
-      "title": "Management Systems",
+      "title": "Business software",
       "title_bn": null,
       "icon": "🗂️",
-      "summary": "Custom dashboards, CRMs, inventory, billing and school management software.",
+      "summary": "Custom systems for stock, billing, sales, clinics and schools, built around how your business already works.",
       "description": "Many businesses still run on spreadsheets, paper and memory. That works until a payment is missed, stock runs out or a report takes a whole day. We build custom systems that keep your data in one place and give you clear reports in a few clicks.\n\nOur school and coaching management system is being built and tested in a real classroom, covering students, classes, attendance, fees, notifications and results. We also build inventory, billing, POS and CRM tools shaped around how your team actually works.",
       "features": [
         "Custom dashboards and reports",
@@ -119,10 +119,10 @@
     },
     {
       "slug": "care-maintenance",
-      "title": "Care & Maintenance",
+      "title": "Care and maintenance",
       "title_bn": null,
       "icon": "🛠️",
-      "summary": "Updates, backups, security and small improvements so your product keeps running.",
+      "summary": "Security updates, backups and small changes after launch, on a monthly plan.",
       "description": "Software is not finished on launch day. Servers need updates, backups need checking and you will want improvements as you grow. Without care, a website can slow down, break after an update or become a security risk.\n\nOur Care & Maintenance plan covers the routine work for a fixed monthly fee. We keep your website or app updated, backed up and monitored, and we handle small changes for you. It is available for projects we built and, after a quick review, for existing Laravel projects.",
       "features": [
         "Software and security updates",
@@ -196,7 +196,7 @@
   ],
   "packages": [
     {
-      "name": "Starter Business Website",
+      "name": "Starter website",
       "price_suffix": "",
       "delivery": "1–2 weeks",
       "features": [
@@ -211,7 +211,7 @@
       "price": 299
     },
     {
-      "name": "Website + Admin Panel",
+      "name": "Website with admin panel",
       "price_suffix": "",
       "delivery": "2–3 weeks",
       "features": [
@@ -226,7 +226,7 @@
       "price": 499
     },
     {
-      "name": "E-commerce Store",
+      "name": "Online store",
       "price_suffix": "",
       "delivery": "4–6 weeks",
       "features": [
@@ -242,7 +242,7 @@
       "price": 799
     },
     {
-      "name": "Business Mobile App",
+      "name": "Business mobile app",
       "price_suffix": "",
       "delivery": "5–8 weeks",
       "features": [
@@ -258,7 +258,7 @@
       "price": 1499
     },
     {
-      "name": "School & Coaching System",
+      "name": "School and coaching system",
       "price_suffix": "/month",
       "delivery": "Ready to set up",
       "features": [
@@ -273,7 +273,7 @@
       "price": 99
     },
     {
-      "name": "Inventory & Billing",
+      "name": "Inventory and billing",
       "price_suffix": "",
       "delivery": "2–4 weeks",
       "features": [
@@ -288,7 +288,7 @@
       "price": 699
     },
     {
-      "name": "Care & Maintenance",
+      "name": "Care and maintenance plan",
       "price_suffix": "/month",
       "delivery": "Ongoing",
       "features": [

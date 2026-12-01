@@ -55,7 +55,7 @@
         @error('message')<div class="err">{{ $message }}</div>@enderror
     </div>
     <div class="full">
-        <button class="btn btn-primary" type="submit" style="width:100%">Send inquiry <span class="arr">→</span></button>
+        <button class="btn btn-primary" type="submit" style="width:100%">Send message</button>
         <p class="note">We reply within 24 hours. Your details are only used to answer your inquiry. <a href="{{ route('privacy') }}" style="color:var(--muted)">Privacy policy</a></p>
     </div>
 </form>

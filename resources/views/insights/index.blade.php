@@ -4,8 +4,8 @@
 <section class="phead">
     <div class="wrap">
         <div class="crumbs"><a href="{{ route('home') }}">Home</a> / Insights</div>
-        <h1>Insights &amp; <span class="serif grad-text">Ideas</span></h1>
-        <p class="lead">Practical advice on websites, apps and business software for founders and growing teams.</p>
+        <h1>Articles</h1>
+        <p class="lead">Notes on websites, apps and business software for small business owners.</p>
     </div>
 </section>
 
@@ -20,7 +20,7 @@
                         <span class="meta">{{ $post->published_at->format('M j, Y') }} · {{ $post->readingMinutes() }} min read</span>
                         <h3 style="margin-top:12px">{{ $post->title }}</h3>
                         <p>{{ $post->excerpt }}</p>
-                        <span class="more">Read article →</span>
+                        <span class="more">Read</span>
                     </a>
                 @endforeach
             </div>

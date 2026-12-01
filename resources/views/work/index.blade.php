@@ -4,9 +4,9 @@
 <section class="phead">
     <div class="wrap">
         <div class="crumbs"><a href="{{ route('home') }}">Home</a> / Work</div>
-        <h1>Our <span class="serif grad-text">Work</span></h1>
-        <p class="lead">Each case study shows the problem, what we are building and real screens from the system.</p>
-        <div class="chips" style="justify-content:center;margin-top:28px">
+        <h1>Work</h1>
+        <p class="lead">Two systems we built for our own businesses, plus demo projects that show what we can build for you. Each page shows the problem, the solution and screens from the system.</p>
+        <div class="chips" style="margin-top:24px">
             <a href="{{ route('work.index') }}" @class(['on' => ! $category])>All</a>
             @foreach(\App\Models\Project::CATEGORIES as $key => $label)
                 <a href="{{ route('work.index', ['category' => $key]) }}" @class(['on' => $category === $key])>{{ $label }}</a>

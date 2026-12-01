@@ -9,7 +9,7 @@
         <div class="meta">
             <div>Scope<b>{{ $project->categoryLabel() }}</b></div>
             <div>Status<b class="status-dot {{ $project->status === 'live' ? '' : 'dev' }}">{{ $project->statusLabel() }}</b></div>
-            @if($tech)<div>Stack<b>{{ implode(' · ', $tech) }}</b></div>@endif
+            @if($tech)<div>Stack<b>{{ implode(', ', $tech) }}</b></div>@endif
         </div>
     </div>
     <div class="visual" aria-hidden="true">
